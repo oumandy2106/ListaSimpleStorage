@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+ul li {
+  cursor: pointer;
+  position: relative;
+  padding: 12px 8px 12px 40px;
+  background: #eee;
+  font-size: 18px;
+  transition: 0.2s;
+  user-select: none;
+}
+
+ul li.completada {
+  background: greenyellow;
+  color: green;
+  text-decoration: line-through;
+}

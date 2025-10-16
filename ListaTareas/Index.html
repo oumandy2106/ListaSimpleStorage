@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista tarea</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body onload="mostrarTareas()">
+    
+    <header>
+        <h1>Lista de tareas</h1>
+    </header>
+
+    <main>
+        <section class="container">
+            <label for="nuevaTarea">Añadir tarea</label>
+            <br>
+            <input type="text" id="nuevaTarea">
+            <button type="button" onclick="addTarea()">Añadir</button>
+            <ul id="lista"> </ul>
+        </section>
+
+        
+
+    </main>
+    <script src="js/app.js"></script>
+    
+</body>
+</html>
